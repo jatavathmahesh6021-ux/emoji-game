@@ -1,0 +1,27 @@
+.app-container {
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom, #9796f0, #fbc7d4);
+  font-family: 'Roboto';
+  display: flex;
+  flex-direction: column;
+}
+
+.emoji-game-body {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.emojis-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  max-width: 1000px;
+  list-style-type: none;
+}

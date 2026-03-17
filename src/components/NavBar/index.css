@@ -1,0 +1,65 @@
+.nav-bar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff33;
+  padding: 20px;
+}
+
+.title-with-score-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.logo-and-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.emoji-logo {
+  width: 40px;
+  height: 40px;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-logo {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+.title {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  margin-left: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .title {
+    font-size: 24px;
+    margin-left: 20px;
+  }
+}
+
+.scores-container {
+  display: flex;
+  align-items: center;
+}
+
+.score {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  margin-left: 15px;
+}
+
+@media screen and (min-width: 768px) {
+  .score {
+    font-size: 24px;
+    margin-left: 30px;
+  }
+}

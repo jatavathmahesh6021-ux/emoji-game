@@ -1,0 +1,34 @@
+.emoji-item {
+  list-style-type: none;
+  margin: 12px;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-item {
+    margin: 24px;
+  }
+}
+
+.emoji-btn {
+  background-color: #ffffff33;
+  border: 2px solid #ffffff30;
+  border-radius: 12px;
+  padding: 20px;
+  cursor: pointer;
+  outline: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.emoji-icon {
+  width: 60px;
+  height: 60px;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-icon {
+    width: 100px;
+    height: 100px;
+  }
+}

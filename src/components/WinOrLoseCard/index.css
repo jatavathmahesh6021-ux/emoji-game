@@ -1,0 +1,111 @@
+.win-or-lose-card {
+  background-color: #ffffff33;
+  border: 2px solid #ffffff30;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  width: 90%;
+  max-width: 800px;
+}
+
+@media screen and (min-width: 768px) {
+  .win-or-lose-card {
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 60px;
+  }
+}
+
+.details-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .details-section {
+    align-items: flex-start;
+  }
+}
+
+.game-status {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+@media screen and (min-width: 768px) {
+  .game-status {
+    font-size: 48px;
+    margin-bottom: 25px;
+  }
+}
+
+.current-score-label {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .current-score-label {
+    font-size: 28px;
+  }
+}
+
+.current-score-value {
+  color: #6a59ff;
+  font-size: 36px;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+@media screen and (min-width: 768px) {
+  .current-score-value {
+    font-size: 48px;
+    margin-bottom: 35px;
+  }
+}
+
+.play-again-button {
+  background-color: #ffce27;
+  color: #3d3d3d;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+  outline: none;
+}
+
+.image-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .image-section {
+    margin-bottom: 0;
+  }
+}
+
+.win-or-lose-image {
+  width: 200px;
+}
+
+@media screen and (min-width: 768px) {
+  .win-or-lose-image {
+    width: 350px;
+  }
+}
